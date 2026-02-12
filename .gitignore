@@ -1,0 +1,8 @@
+__pycache__
+build/
+dist/
+debug/
+.venv/
+MAA_END.spec
+MAA_START.spec
+notify.yaml
